@@ -1,0 +1,5 @@
+<mj-section padding-bottom=10px>
+  <mj-column padding=0>
+        <mj-image padding=0 width="650px" src="./imagenes/indesa--logo.png"></mj-image>
+  </mj-column>
+</mj-section>

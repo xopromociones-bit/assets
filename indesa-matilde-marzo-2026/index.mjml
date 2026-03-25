@@ -1,0 +1,96 @@
+<mjml>
+  <mj-head>
+    <mj-title>Proyecto Matilde - Providencia - Indesa Inmobiliaria</mj-title>
+    <mj-font name="Lato" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" />
+    <mj-attributes>
+      <mj-text font-family="Lato" align="center" color="#1d1d1d" />
+    </mj-attributes>
+    <mj-style> .apply-font-stack, .apply-font-stack p, .apply-font-stack h1 { font-family: "Lato", "Trebuchet MS", sans-serif; } </mj-style>
+    <mj-style> .center p { text-align:left; } </mj-style>
+    <mj-style> @media only screen and (orientation:portrait) { .center p { text-align:center; } } </mj-style>
+  </mj-head>
+  <mj-body background-color="#ffffff" width=650px>
+    <mj-include path="./header.mjml" />
+    <mj-hero padding=0>
+      <mj-image src="./imagenes/mail-matilde-cotizador-1.webp" padding=0></mj-image>
+    </mj-hero>
+        <mj-section>
+
+      <mj-column width="65%" vertical-align=middle>
+        <mj-text css-class="apply-font-stack center" align="left" line-height=1.65 font-size=14px>
+					<p style="text-align:left; font-size:16px;font-weight:600">¡Hola! Soy Alejandra, seré la encargada de acompañarte
+durante todo este proceso para que tu experiencia con Plaza
+          Matilde sea cercana, clara y simple en cada etapa.</p>
+        <p style="text-align:left; font-size:16px;">Muy pronto me pondré en contacto contigo para entregarte
+toda la información que necesites sobre el proyecto, resolver
+tus dudas y orientarte para que encuentres la mejor alternativa
+          para ti.</p>
+<p style="text-align:left; font-size:16px;">Si prefieres, también puedes escribirme directamente por
+        WhatsApp y estaré feliz de ayudarte.</p>
+        </mj-text>
+       <mj-button css-class="apply-font-stack" border-radius=20px background-color="#17233D" color="white" font-size="22px" line-height=1 align="left"><a href="#!" style="color:#ffffff; text-decoration:none;">Contactar por WhatsApp</a></mj-button>
+      </mj-column>
+                <mj-column width="35%" vertical-align=middle>
+        <mj-image src="./imagenes/mail-matilde-cotizador-2.webp">
+        </mj-image>
+        <mj-text css-class="apply-font-stack center" align="center" line-height=1.65 font-size=14px>
+<strong>Alejandra Berrios</strong><br>
+<strong>Ejecutiva de ventas Providencia</strong><br>
+plazamatilde@indesa.cl<br>
++56 9 6584 8159<br>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+                  <mj-section padding-left=0 padding-right=0 padding-bottom=0>
+      <mj-column padding-left=0 padding-right=0>
+        <mj-divider padding-left=0 padding-right=0 padding-top=0 padding-bottom=0 width="95%" border-width="2px" border-style="solid" border-color="#17233D" />
+      </mj-column>
+    </mj-section>
+    <mj-section background-color="#fff" padding-bottom=0>
+      <mj-column width="85%">
+        <mj-text align="center" line-height=1.25 padding-bottom=0>
+          <h2 style="font-size:20px;font-weight:600;">Edificio Plaza Matilde ofrece departamentos de
+2 y 3 dormitorios, frente a una plaza, con terrazas llenas de luz natural y la seguridad
+de un edificio con acceso controlado 24/7.</h2>
+          <p style="font-size:18px;">Una oportunidad única para vivir en una zona residencial con vida de barrio, ciclovías, cafés, y excelente conectividad.</p>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    </mj-section>
+        <mj-section padding-left=0 padding-right=0 padding-bottom=0>
+      <mj-column padding-left=0 padding-right=0>
+        <mj-divider padding-left=0 padding-right=0 padding-top=0 padding-bottom=0 width="95%" border-width="2px" border-style="solid" border-color="#17233D" />
+      </mj-column>
+    </mj-section>
+
+    <mj-section padding-top=0 padding-bottom=0>
+      <mj-column>
+        <mj-image padding-left=10px padding-right=5px width="650px" src="./imagenes/mail-matilde-cotizador-4.webp"></mj-image>
+      </mj-column>
+      <mj-column>
+        <mj-image padding-left=5px padding-right=10px width="650px" src="./imagenes/mail-matilde-cotizador-5.webp"></mj-image>
+      </mj-column>
+    </mj-section>
+        <mj-section background-color="#fff">
+      <mj-column>
+        <mj-button css-class="apply-font-stack" border-radius=20px background-color="#17233D" color="white" padding=0 font-size="18px" line-height=1><a href="#!" style="color:#ffffff; text-decoration:none;">Quiero saber más</a></mj-button>
+      </mj-column>
+    </mj-section>
+    <mj-section padding=0>
+      <mj-column padding=0>
+        <mj-image padding=0 src="./imagenes/mail-matilde-cotizador-6.webp"></mj-image>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-bottom=0>
+      <mj-column>
+        <mj-image src="./imagenes/indesa--logo-footer.png"></mj-image>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-left=0 padding-right=0>
+      <mj-column padding-left=0 padding-right=0>
+        <mj-divider padding-left=0 padding-right=0 padding-top=0 padding-bottom=0 width="95%" border-width="2px" border-style="solid" border-color="#17233D" />
+      </mj-column>
+    </mj-section>
+    <mj-include path="./footer.mjml" />
+  </mj-body>
+</mjml>

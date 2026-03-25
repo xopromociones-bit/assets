@@ -1,0 +1,15 @@
+<mj-section padding-bottom=0>
+  <mj-column>
+    <mj-text  css-class="apply-font-stack" align="center" line-height=1.5>
+Puedes encontrarnos en:<br>
+*|LIST:ADDRESS|*
+    </mj-text>
+  </mj-column>
+</mj-section>
+<mj-section padding-top=0>
+  <mj-column>
+    <mj-text  css-class="apply-font-stack" align="center" line-height=1.5>
+      ¿Has cambiado de idea? Puedes <a href="*|UNSUB|*">cancelar suscripción</a> cuando lo desees.
+    </mj-text>
+  </mj-column>
+</mj-section>

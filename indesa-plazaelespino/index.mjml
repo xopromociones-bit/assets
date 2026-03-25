@@ -1,0 +1,110 @@
+<mjml>
+  <mj-head>
+    <mj-title>Proyecto Plaza El Espino - Lo Barnechea - Indesa Inmobiliaria</mj-title>
+    <mj-font name="Lato" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" />
+    <mj-attributes>
+      <mj-text font-family="Lato" align="center" color="#1d1d1d" />
+    </mj-attributes>
+    <mj-style> .apply-font-stack, .apply-font-stack p, .apply-font-stack h1 { font-family: "Lato", "Trebuchet MS", sans-serif; } </mj-style>
+    <mj-style> .center p { text-align:left; } </mj-style>
+    <mj-style> @media only screen and (orientation:portrait) { .center p { text-align:center; } } </mj-style>
+  </mj-head>
+  <mj-body background-color="#ffffff" width=650px>
+    <mj-include path="./header.mjml" />
+    <mj-hero padding=0>
+      <mj-image src="./imagenes/indesa--plaza-el-espino-hero.jpg" padding=0></mj-image>
+    </mj-hero>
+    <mj-section background-color="#fff" padding-bottom=0>
+      <mj-column width="90%">
+        <mj-text align="center" line-height=1.25 color="#025642" padding-bottom=0>
+          <h1 style="font-weight:bold;">¿Buscas vivir rodeado de naturaleza, pero conectado a todo en La Dehesa?</h1>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section background-color="#fff" padding-top=0 padding-bottom=0 padding-left=20px padding-right=20px>
+      <mj-column>
+        <mj-text css-class="apply-font-stack" align="center" line-height=1.25 padding-top=0 font-size=15px color=#1d1d1d> Departamentos desde </mj-text>
+        <mj-button css-class="apply-font-stack" background-color="#025642" color="white" padding=0 font-size="18px" text-transform="uppercase" width=180px line-height=2.2>UF 8.090</mj-button>
+      </mj-column>
+      <mj-column>
+        <mj-text css-class="apply-font-stack" align="center" line-height=1.25 padding-top=0 font-size=15px color=#1d1d1d> Pago del pie en hasta </mj-text>
+        <mj-button width=180px css-class="apply-font-stack" background-color="#025642" color="white" padding=0 font-size="18px" text-transform="uppercase" line-height=2.2>23 cuotas</mj-button>
+      </mj-column>
+      <mj-column>
+        <mj-text css-class="apply-font-stack" align="center" line-height=1.25 padding-top=0 font-size=15px color=#1d1d1d> 2 y 3 dormitorios </mj-text>
+        <mj-button css-class="apply-font-stack" width=180px font-family="Lato" background-color="#025642" color="white" padding=0 font-size="18px" text-transform="uppercase" line-height=1>Tradicional y duplex</mj-button>
+      </mj-column>
+    </mj-section>
+    <mj-section background-color="#fff" padding-top=0 padding-bottom=0>
+      <mj-column width="95%">
+        <mj-text css-class="apply-font-stack" align="center" line-height=1.5 color="#1D1D1B" font-size="20px">
+          <p>Un proyecto exclusivo de solo 4 pisos y 54 departamentos, ubicado en el corazón de La Dehesa, a pasos de malls, colegios, clínicas y gastronomía.</p>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section background-color="#fff" padding-top=0>
+      <mj-column>
+        <mj-button css-class="apply-font-stack" border-radius=20px background-color="#025642" color="white" padding=0 font-size="18px" line-height=1><a href="#!" style="color:#ffffff; text-decoration:none;">Cotiza aquí</a></mj-button>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-left=0 padding-right=0 padding-bottom=0>
+      <mj-column padding-left=0 padding-right=0>
+        <mj-divider padding-left=0 padding-right=0 padding-top=0 padding-bottom=0 width="95%" border-width="2px" border-style="solid" border-color="#17233D" />
+      </mj-column>
+    </mj-section>
+    <mj-section padding-top=0 padding-bottom=0>
+      <mj-column>
+        <mj-image padding-left=10px padding-right=5px width="650px" src="./imagenes/indesa--plaza-el-espino-col-1.jpg"></mj-image>
+      </mj-column>
+      <mj-column>
+        <mj-image padding-left=5px padding-right=10px width="650px" src="./imagenes/indesa--plaza-el-espino-col-2.jpg"></mj-image>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-left=0 padding-right=0 padding-top=0>
+      <mj-column padding-left=0 padding-right=0>
+        <mj-divider padding-left=0 padding-right=0 padding-top=0 padding-bottom=0 width="95%" border-width="2px" border-style="solid" border-color="#17233D" />
+      </mj-column>
+    </mj-section>
+    <mj-section padding-top=0 padding-bottom=0>
+      <mj-column padding-top=0 padding-bottom=0>
+        <mj-text css-class="apply-font-stack" color="#025642" font-size=14px font-weight=bold padding-top=0 padding-bottom=0> No dejes pasar esta oportunidad. Cotiza ahora y asegura tu hogar. </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-left=0 padding-right=0>
+      <mj-column padding-left=0 padding-right=0>
+        <mj-divider padding-left=0 padding-right=0 padding-top=0 padding-bottom=0 width="95%" border-width="2px" border-style="solid" border-color="#17233D" />
+      </mj-column>
+    </mj-section>
+    <mj-section>
+      <mj-column width="25%" padding=0 vertical-align=middle>
+        <mj-image padding=0 src="./imagenes/indesa--plaza-el-espino-krzeminski.png"></mj-image>
+      </mj-column>
+      <mj-column width="30%" vertical-align=middle>
+        <mj-text css-class="apply-font-stack center" align="left">
+          <p style="font-size:20px; font-weight:bold; line-height:1.25; margin:0;">Natalia<br>Krzeminski</p>
+          <p style="font-size:14px;margin-top:5px;">Jefa de Ventas</p>
+          <p style="line-height:1.5;margin-top:5px;">plazaelespino@indesa.cl<br>+56 9 66281522</p>
+        </mj-text>
+      </mj-column>
+      <mj-column width="30%" vertical-align=middle>
+        <mj-button css-class="apply-font-stack" border-radius=20px background-color="#025642" color="white" padding=0 font-size="18px" line-height=1><a href="#!" style="color:#ffffff; text-decoration:none;">Cotiza aquí</a></mj-button>
+      </mj-column>
+    </mj-section>
+    <mj-section padding=0>
+      <mj-column padding=0>
+        <mj-image padding=0 src="./imagenes/indesa--plaza-el-espino-pie.jpg"></mj-image>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-bottom=0>
+      <mj-column>
+        <mj-image src="./imagenes/indesa--logo-footer.png"></mj-image>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-left=0 padding-right=0>
+      <mj-column padding-left=0 padding-right=0>
+        <mj-divider padding-left=0 padding-right=0 padding-top=0 padding-bottom=0 width="95%" border-width="2px" border-style="solid" border-color="#17233D" />
+      </mj-column>
+    </mj-section>
+    <mj-include path="./footer.mjml" />
+  </mj-body>
+</mjml>
